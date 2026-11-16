@@ -1422,7 +1422,7 @@
   }
   .banner-global_wrapper {
     position: relative;
-    display: none;
+    display: block;
   }
   .banner-global_wrapper.webinar {
     display: block;
@@ -2321,6 +2321,7 @@
     display: none;
   }
   .nav-banner_component {
+    display: none;
     background-color: var(--background-color--navbar-background);
   }
   .nav-banner_wrapper {

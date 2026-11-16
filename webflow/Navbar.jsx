@@ -46,7 +46,7 @@ const _interactionsData = JSON.parse(
  * @see {@link https://the-bitcoin-way.design.webflow.com | Source site in Webflow}
  */
 export function Navbar({
-  bannerWebinarVisibility = true,
+  bannerWebinarVisibility = false,
 
   ctaButton = {
     href: "/contact",
