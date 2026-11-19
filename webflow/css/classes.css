@@ -363,6 +363,9 @@
     text-decoration: none;
     transform-style: preserve-3d;
   }
+  .button:where(.w-variant-7dbe4b19-d90e-5e23-ef4b-39b5a67812bb) {
+    text-wrap: nowrap;
+  }
   .button:hover {
     border-color: var(--border-color--border-alternate);
     background-color: var(--background-color--background-alternate);
