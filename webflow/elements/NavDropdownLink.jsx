@@ -52,7 +52,9 @@ export function NavDropdownLink({
               tag={"div"}
               viewBox={"0 0 30 30"}
             >
-              {iconEmbedSmall}
+              <Block className={"icon-embed-small"} tag={"div"}>
+                {iconEmbedSmall}
+              </Block>
             </Block>
           </Block>
           <Block className={"nav_text-wrapper"} tag={"div"}>
