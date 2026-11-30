@@ -25,16 +25,16 @@ import { Spacer } from "../special/Spacer";
  * @see {@link https://the-bitcoin-way.design.webflow.com | Source site in Webflow}
  */
 export function BannerWebinar({
-  backgroundImage = "https://cdn.prod.website-files.com/66ed44315e6f361d9b343f37/6ac745259e773ab39e19ee03_panama.avif",
+  backgroundImage = "https://cdn.prod.website-files.com/66ed44315e6f361d9b343f37/6b0d1564232630f95a7e6e7c_iar-afB0QQw.jpg",
   bannerTextEyebrow = "Free webinar",
-  bannerTextHeading = "You need a second residency!",
+  bannerTextHeading = "Self-Custody: 2026 in Review",
   bannerTextLinkText = "Save your seat",
-  bannerTextSubtext = "Gates are closing! See where you can still go, and what it takes to get there.",
+  bannerTextSubtext = "Wallet flaws, supply-chain implants and a $6 billion exchange hack: what actually went wrong in 2026, and what to do before 2027.",
   countdownCountdownLabel = "Next session in",
-  countdownSessionDates = "2026-10-28T21:00:00-04:00, 2026-11-04T21:00:00-05:00, 2026-11-11T21:00:00-05:00",
+  countdownSessionDates = "2026-12-11T12:00:00-05:00",
 
   link = {
-    href: "/webinar",
+    href: "/webinars/self-custody-2026-in-review?utm_source=tbw&utm_medium=website-banner&utm_campaign=261211-self-custody-2026-in-review-webinar",
   },
 
   paddingBottom = "Large",
